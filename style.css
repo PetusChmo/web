@@ -1,0 +1,29 @@
+body {
+    font-family: Calibri,  sans-serif; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #ff0000; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */ 
+}
+h1 {
+    color: #19005d; /* Цвет заголовка */
+    font-size: 44px; /* Размер шрифта в пунктах */
+    font-family: Verdana, monospace; /* Семейство шрифтов */
+    animation: color-change 5s infinite;
+}
+@keyframes color-change {
+  0%   { color: rgb(255, 255, 255);
+        font-size : 24px;
+         }
+  25%  { color: rgb(48, 199, 45);
+        font-size : 28px;
+        }
+  50% { color: rgb(0, 0, 0);
+        font-size : 32px;
+        }
+  75% { color: rgb(255, 115, 0);
+        font-size : 36px; 
+        }
+  100% { color: rgb(3, 28, 63);
+        font-size : 40px;
+        }
+}
